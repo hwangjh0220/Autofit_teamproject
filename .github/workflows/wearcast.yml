@@ -3,8 +3,8 @@ name: WearCast morning message
 
 on:
   schedule:
-    # 매일 한국 시간 07:30 = UTC 22:30 (전날). 실제 실행은 몇 분 늦을 수 있다.
-    - cron: "30 22 * * *"
+    #실제 실행은 몇 분 늦을 수 있다.
+    - cron: "30 21 * * *"   # 한국 시간 06:30 (UTC 21:30)
   workflow_dispatch:  # Actions 탭에서 직접 실행해 볼 수 있는 버튼
 
 permissions:
